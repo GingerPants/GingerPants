@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ji-hae 👋
 
-<!--
-**GingerPants/GingerPants** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT Administrator based in Frankfurt, Germany.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Windows client and server administration
+- IT support and troubleshooting
+- Endpoint management and software distribution with ACMP
+- Active Directory user and permission administration
+- WSUS and Windows update troubleshooting
+- PowerShell for administrative tasks
+- Basic Linux administration
+
+## Current focus
+
+I'm deepening my practical skills in endpoint management, Windows administration, Linux, virtualization, and IT security through hands-on learning and lab work.
+
+## Background
+
+- B.Eng. in Computer Engineering, Seoul Digital University
+- Korean (C2) · English (C1) · German (B1–B2)
